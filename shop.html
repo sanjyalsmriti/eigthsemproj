@@ -1,0 +1,195 @@
+-<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MeroMarket Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f5f6fa;
+    }
+
+    header {
+      background: #e77ca0;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      font-size: 22px;
+    }
+
+    .container {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 👈 FIXED 4 columns */
+  gap: 20px;
+}
+/* Tablet */
+@media (max-width: 992px) {
+  .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      animation: fadeUp 0.6s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 15px;
+    }
+
+    .title {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .price {
+      color: #e77ca0;
+      font-weight: bold;
+    }
+
+    .btn {
+      margin-top: 10px;
+      padding: 8px;
+      width: 100%;
+      border: none;
+      background: #e77ca0;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>🛍️ MeroMarket Shop</header>
+
+<div class="container">
+
+  <!-- Product 1 -->
+  <div class="card">
+    <img src="./assets/tshirt.png">
+    <div class="card-body">
+      <div class="title">Cool T-Shirt</div>
+      <div class="price">Rs. 1200</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="card">
+    <img src="./assets/shoes.jfif">
+    <div class="card-body">
+      <div class="title">Running Shoes</div>
+      <div class="price">Rs. 3500</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Product 3 -->
+  <div class="card">
+    <img src="./assets/ss.jpeg">
+    <div class="card-body">
+      <div class="title">Winter Jacket</div>
+      <div class="price">Rs. 5000</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Product 4 -->
+  <div class="card">
+    <img src="./assets/bag.jpg">
+    <div class="card-body">
+      <div class="title">Stylish Bag</div>
+      <div class="price">Rs. 2200</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+  <div class="card">
+    <img src="./assets/tshirt.png">
+    <div class="card-body">
+      <div class="title">Cool T-Shirt</div>
+      <div class="price">Rs. 1200</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="card">
+    <img src="./assets/shoes.jfif">
+    <div class="card-body">
+      <div class="title">Running Shoes</div>
+      <div class="price">Rs. 3500</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Product 3 -->
+  <div class="card">
+    <img src="./assets/ss.jpeg">
+    <div class="card-body">
+      <div class="title">Winter Jacket</div>
+      <div class="price">Rs. 5000</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- Product 4 -->
+  <div class="card">
+    <img src="./assets/bag.jpg">
+    <div class="card-body">
+      <div class="title">Stylish Bag</div>
+      <div class="price">Rs. 2200</div>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+</div>
+
+
+
+    
+
+</div>
+
+
+
+</body>
+</html>
